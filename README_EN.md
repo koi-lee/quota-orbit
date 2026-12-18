@@ -2,7 +2,7 @@
 
 Check remaining quota and reset times for **Codex, Claude Code, Antigravity and Grok Build** in the menu bar. Pin a quota to a floating window or explore recorded token usage in a heatmap, line chart or bar chart.
 
-[Download for Mac](https://github.com/koi-lee/quota-orbit/releases/latest) · [Installation](docs/INSTALL_EN.md) · [Mac app](https://www.starshoreai.com/quota-orbit/mac-en.html) · [简体中文](README.md)
+[Download for Mac](https://github.com/koi-lee/quota-orbit/releases/latest) · [Try the demo (Chinese, sample data)](https://www.starshoreai.com/quota-orbit/mac-en.html#demo) · [Installation](docs/INSTALL_EN.md) · [Mac app](https://www.starshoreai.com/quota-orbit/mac-en.html) · [简体中文](README.md)
 
 **Public trial 1.4.0 (227)** · Apple silicon · macOS 13 or later. Download the arm64 DMG from Releases. The public source below covers an earlier client.
 

@@ -2,7 +2,7 @@
 
 在 Mac 菜单栏查看 **Codex、Claude Code、Antigravity 和 Grok Build** 的剩余额度与恢复时间。把常看的额度固定在独立悬浮窗，也可以用热力图、折线图或柱状图回看有记录的 Token 用量。
 
-[下载 Mac 试用版](https://github.com/koi-lee/quota-orbit/releases/latest) · [安装与首次使用](docs/INSTALL.md) · [Mac 官网](https://www.starshoreai.com/quota-orbit/) · [English](README_EN.md)
+[下载 Mac 试用版](https://github.com/koi-lee/quota-orbit/releases/latest) · [体验交互演示（示例数据）](https://www.starshoreai.com/quota-orbit/#demo) · [安装与首次使用](docs/INSTALL.md) · [Mac 官网](https://www.starshoreai.com/quota-orbit/) · [English](README_EN.md)
 
 **公开试用版 1.4.0（227）** · Apple 芯片 · macOS 13 或更高版本。请在发布页下载 arm64 DMG。本仓库公开源码对应早期客户端。
 
