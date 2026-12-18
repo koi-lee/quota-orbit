@@ -1,16 +1,12 @@
-# 额度星盘 · Quota Orbit
+# 额度星盘 · Quota Orbit for Mac
 
-在 Mac 上随时查看 Codex 还剩多少额度、什么时候恢复，并关注公开重置消息，方便安排接下来的工作。
+在 Mac 菜单栏查看 **Codex、Claude Code、Antigravity 和 Grok Build** 的剩余额度与恢复时间。把常看的额度固定在独立悬浮窗，也可以用热力图、折线图或柱状图回看有记录的 Token 用量。
 
-额度星盘通过桌宠和菜单栏，把常用信息放在手边：
+[下载 Mac 试用版](https://github.com/koi-lee/quota-orbit/releases/latest) · [安装与首次使用](docs/INSTALL.md) · [Mac 官网](https://www.starshoreai.com/quota-orbit/) · [English](README_EN.md)
 
-- **准备开始任务时**，查看剩余额度与恢复时间，决定现在继续，还是稍后再做。
-- **使用过程中**，查看本次会话里的额度变化，了解可用额度的变化情况。
-- **关注额度重置时**，集中查看公开消息及进展，减少反复打开消息页面查询。
+**公开试用版 1.4.0（227）** · Apple 芯片 · macOS 13 或更高版本。请在发布页下载 arm64 DMG。本仓库公开源码对应早期客户端。
 
-点击桌宠即可展开星盘，也可以直接从菜单栏查看。查看个人额度需要在本机安装并登录 Codex CLI；公开重置公告不代表你的个人额度已经恢复。
-
-[下载 Mac 公开试用版](https://github.com/koi-lee/quota-orbit/releases/latest) · [安装与首次使用](docs/INSTALL.md) · [额度星盘网站](https://www.starshoreai.com/quota-orbit/) · [English](README_EN.md)
+想看今天有没有公开重置？[打开 Codex Reset](https://codexreset.fyi/)，无需安装。公开公告不代表个人额度已经恢复。
 
 ## 公开重置使用指南
 
@@ -22,65 +18,21 @@
 
 网页指南说明公开消息与提醒；个人额度仍需在自己的账号或符合条件的 Mac 客户端中查看。
 
-## 在桌面上查看额度与消息
-
-一个陪在桌面上的阅读小人，配合可展开的星盘，帮你看 Codex 还剩多少额度、什么时候恢复。它是独立的 macOS App。
-
-### 看剩余额度与恢复时间
-
-![桌宠旁展开额度星盘，显示剩余额度和恢复时间（示例数据）](docs/images/desktop-quota.jpg)
-
-点击角色展开星盘，在「额度」「消息」「变化」之间切换；也可以从菜单栏查看额度。
-
-### 看重置消息
-
-![重置消息星盘与消息详情面板（演示模式）](docs/images/desktop-messages.jpg)
-
-展开消息详情，查看公开重置消息的进展。公开消息与个人账号额度分别展示，公告不代表自己的额度已经到账。
-
-### 看本机额度变化
-
-![额度足迹面板展示两条额度变化记录（示例数据）](docs/images/desktop-changes.jpg)
-
-查看本次会话中的额度变化；恢复周期变化后重新记录。
-
-> 以上为客户端演示模式的真实界面截图，额度、消息与时间均为示例数据；演示提醒不会发送系统通知。公开源码版需在本机安装并登录 Codex CLI 才能读取真实额度。
-
-## Mac 公开试用版 · 1.3.6（72）
-
-[下载 Quota Orbit 1.3.6（Apple 芯片）](https://github.com/koi-lee/quota-orbit/releases/download/v1.3.6/Quota-Orbit-1.3.6-arm64.dmg)
-
-Apple 芯片 · macOS 13+｜App Store 版尚未上架。此包使用 Developer ID 签名并经 Apple 公证；这是公开试用版，仍可能存在问题。
-
-1. 查看个人额度前，先安装并登录 Codex CLI（ChatGPT 账号）。本版不捆绑 CLI helper。
-2. 打开 DMG，将 Quota Orbit 拖到 Applications，再从 Applications 启动。
-3. 点击桌宠查看额度与公开消息；在 App 内主动开启通知。
-
-首次安装或尚未配置 Codex CLI，请按[安装与首次使用](docs/INSTALL.md)完成安装、登录和连接检查。
-
-已有同名 App 时先退出并保留旧安装包，再替换。公开重置公告不保证个人额度已到账。反馈时请附系统版本和问题截图，不提供账号凭据。对应源码见 `v1.3.6` 标签；安装包校验值见同一 Release 的 SHA256SUMS.txt。
-
 ## 可选：把额度星盘带到 AI Passport
 
 如果你已有 AI Passport 硬件，可以在小屏上查看公开重置消息；选装独立的 Mac 同步助手后，还能显示个人额度。个人同步需要 Mac 保持唤醒、登录 Codex，并与设备处于同一 Wi-Fi。只在 Mac 上使用额度星盘，无需安装这些配套内容。
 
 | 你想做什么 | 需要哪个 | 下载与说明 |
 |---|---|---|
-| 在Mac上用桌宠/菜单栏查看Codex额度 | **Quota Orbit Mac主客户端**，不需要Passport | [Mac 公开试用版](https://github.com/koi-lee/quota-orbit/releases/latest) |
+| 在 Mac 菜单栏查看额度 | **Quota Orbit Mac主客户端**，不需要Passport | [Mac 公开试用版](https://github.com/koi-lee/quota-orbit/releases/latest) |
 | 把 Mac 上的 Codex 个人额度同步到 AI Passport | **Passport Mac 同步助手**，独立于 Quota Orbit 主客户端 | [预发布 0.3.0（Apple 芯片）](https://github.com/koi-lee/quota-orbit-aipassport/releases/tag/passport-helper-v0.3.0) · [简体中文说明](https://github.com/koi-lee/quota-orbit-aipassport/releases/download/passport-helper-v0.3.0/README.zh_CN.md) · [繁體中文](https://github.com/koi-lee/quota-orbit-aipassport/releases/download/passport-helper-v0.3.0/README.zh_TW.md) · [English](https://github.com/koi-lee/quota-orbit-aipassport/releases/download/passport-helper-v0.3.0/README.en.md) |
 | 给AI Passport硬件安装玩法 | **设备固件**，不是Mac安装包 | [社区安装](https://ai-passport.folotoy.cn/plays/1250/) |
 
 [AI Passport 固件、设备指南与同步助手](https://github.com/koi-lee/quota-orbit-aipassport)
 
-## 数据与消息说明
+## 公开源码与发行版
 
-App 运行并联网时检查公开消息；消息来自公开源或第三方转录，请核对原帖。账号凭据与使用数据留在本机，不上传至此仓库。额度可用性取决于 Codex 实际返回内容；无数据、失败或过期不代表重置完成。
-
-## 当前发布范围
-
-这是新版客户端的 **AGPL-3.0 公开源码**，包含 Swift 源码、测试和本地桌宠资源。网站、服务器、浏览器扩展、开发者配置和凭据不在此仓库中。旧 Codex Limit Meter v1.1.3 及更早标签保留原 MIT 许可，已停止维护，界面与新版不同。
-
-GitHub 自动生成的 Source code 归档包含本仓库的 Mac 主客户端源码。AI Passport 固件与同步助手在独立仓库维护和分发。
+本仓库提供早期 Mac 客户端的 AGPL-3.0 源码和测试。本地构建及 GitHub 自动生成的源码归档与 1.4.0 安装包不同。v1.1.3 及更早标签保留 MIT 许可。AI Passport 独立分发。
 
 ## 本地构建
 
