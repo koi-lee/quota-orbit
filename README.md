@@ -14,11 +14,11 @@
 
 ## 公开重置使用指南
 
-- [个人额度恢复与公开重置有什么区别？](https://www.starshoreai.com/quota-orbit/codex-quota-reset.html)
-- [怎样订阅 Codex 公开重置提醒](https://www.starshoreai.com/quota-orbit/codex-reset-alerts.html)
-- [把公开消息接入工具：HTTP API、RSS 与 MCP](https://www.starshoreai.com/quota-orbit/codex-reset-api.html)
+- [个人额度恢复与公开重置有什么区别？](https://codexreset.fyi/codex-quota-reset)
+- [怎样订阅 Codex 公开重置提醒](https://codexreset.fyi/codex-reset-alerts)
+- [把公开消息接入工具：HTTP API、RSS 与 MCP](https://codexreset.fyi/codex-reset-api)
 
-[全部指南](https://www.starshoreai.com/quota-orbit/guides.html) · [繁體中文](https://www.starshoreai.com/quota-orbit/guides.zh-TW.html) · [English](https://www.starshoreai.com/quota-orbit/guides.en.html) · [日本語](https://www.starshoreai.com/quota-orbit/guides.ja.html) · [한국어](https://www.starshoreai.com/quota-orbit/guides.ko.html)
+[全部指南](https://codexreset.fyi/guides) · [繁體中文](https://codexreset.fyi/guides.zh-TW) · [English](https://codexreset.fyi/guides.en) · [日本語](https://codexreset.fyi/guides.ja) · [한국어](https://codexreset.fyi/guides.ko)
 
 网页指南说明公开消息与提醒；个人额度仍需在自己的账号或符合条件的 Mac 客户端中查看。
 
